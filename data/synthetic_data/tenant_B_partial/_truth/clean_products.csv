@@ -1,0 +1,121 @@
+sku_id,product_name,category,list_price,unit_cost,weight_kg,launch_date,discontinued_date,primary_vendor_id
+PRD-10001,Orbit Cotton Kurta Plus,apparel,1399.0,681.18,0.512,2024-04-20,,PRDV109
+PRD-10002,Trayi Leggings Premium,apparel,549.0,275.25,0.683,2026-10-17,,PRDV106
+PRD-10003,Indigo Loom Printed Dress Pro,apparel,3499.0,1536.51,0.961,2023-10-07,,PRDV105
+PRD-10004,Kriti Ethnic Jacket Plus,apparel,1599.0,824.94,0.57,2023-08-05,,PRDV105
+PRD-10005,Tatva Slim Fit Jeans Eco,apparel,949.0,505.46,0.329,2024-01-05,,PRDV110
+PRD-10006,Kriti Silk Saree Essential,apparel,1399.0,743.41,0.72,2025-06-11,,PRDV111
+PRD-10007,Veda Polo T-Shirt Classic,apparel,349.0,145.54,0.685,2024-06-19,,PRDV100
+PRD-10008,Zoya Slim Fit Jeans Plus,apparel,3099.0,1592.14,0.366,2024-12-28,,PRDV104
+PRD-10009,Veda Printed Dress Essential,apparel,549.0,219.53,0.228,2025-04-10,,PRDV110
+PRD-10010,Orbit Hair Oil Pro,beauty,1499.0,614.79,0.313,2026-07-08,,PRDV107
+PRD-10011,Indigo Loom Polo T-Shirt Premium,apparel,349.0,183.66,0.457,2023-09-02,,PRDV109
+PRD-10012,Veda Perfume Premium,beauty,199.0,88.59,0.516,2026-10-01,,PRDV107
+PRD-10013,Orbit Hair Oil Plus,beauty,2399.0,994.68,0.156,2026-04-25,,PRDV107
+PRD-10014,Nimbus Body Lotion Plus,beauty,249.0,89.92,0.527,2024-10-01,,PRDV100
+PRD-10015,Dhruv Perfume Classic,beauty,2299.0,1068.24,0.217,2023-07-21,,PRDV107
+PRD-10016,Nimbus Linen Shirt Lite,apparel,1099.0,486.78,0.764,2024-12-17,,PRDV102
+PRD-10017,Rasa Nail Kit Plus,beauty,249.0,110.36,0.436,2024-11-27,,PRDV111
+PRD-10018,Maya Leggings Max,apparel,1599.0,695.04,0.275,2022-11-29,,PRDV106
+PRD-10019,Zoya Sunscreen SPF50 Premium,beauty,249.0,110.23,0.13,2024-06-28,,PRDV111
+PRD-10020,Rasa Leggings Premium,apparel,2099.0,782.79,0.455,2026-05-25,,PRDV103
+PRD-10021,Indigo Loom Silk Saree Classic,apparel,499.0,207.25,0.566,2024-08-14,,PRDV100
+PRD-10022,Dhruv Slim Fit Jeans Plus,apparel,1499.0,761.43,0.635,2023-05-10,,PRDV103
+PRD-10023,Dhruv Polo T-Shirt Classic,apparel,2399.0,1197.76,0.503,2026-06-14,,PRDV103
+PRD-10024,Indigo Loom Cotton Kurta Plus,apparel,649.0,277.45,0.236,2025-02-12,,PRDV110
+PRD-10025,Rasa Polo T-Shirt Essential,apparel,2399.0,1090.38,0.562,2025-01-02,2026-07-03,PRDV110
+PRD-10026,Saanjh Shampoo Max,beauty,1199.0,420.34,0.347,2025-02-01,,PRDV102
+PRD-10027,Maya Perfume Pro,beauty,2299.0,1034.0,0.389,2024-12-07,,PRDV102
+PRD-10028,Maya Ethnic Jacket Premium,apparel,2299.0,1117.61,0.948,2024-02-04,,PRDV100
+PRD-10029,Indigo Loom Hoodie Eco,apparel,1599.0,735.41,0.431,2022-12-05,,PRDV102
+PRD-10030,Orbit Sunscreen SPF50 Premium,beauty,1999.0,710.97,0.068,2023-02-10,,PRDV108
+PRD-10031,Trayi Matte Lipstick Classic,beauty,499.0,220.44,0.371,2024-04-08,,PRDV109
+PRD-10032,Zoya Linen Shirt Pro,apparel,1999.0,838.88,0.665,2024-06-23,,PRDV107
+PRD-10033,Dhruv Leggings Pro,apparel,1599.0,837.38,0.429,2025-12-15,,PRDV111
+PRD-10034,Kosha Track Pants Eco,apparel,949.0,480.13,0.963,2022-10-25,,PRDV102
+PRD-10035,Tatva Face Wash Essential,beauty,899.0,328.73,0.562,2026-02-14,,PRDV109
+PRD-10036,Nimbus Silk Saree Plus,apparel,699.0,293.89,0.402,2023-08-02,,PRDV104
+PRD-10037,Saanjh Face Wash Lite,beauty,1499.0,711.8,0.434,2024-07-21,,PRDV103
+PRD-10038,Tatva Matte Lipstick Premium,beauty,199.0,96.27,0.093,2023-11-30,,PRDV108
+PRD-10039,Nimbus Nail Kit Classic,beauty,799.0,280.85,0.425,2025-05-05,,PRDV108
+PRD-10040,Maya Kajal Classic,beauty,349.0,159.86,0.441,2023-05-15,,PRDV107
+PRD-10041,Zoya Nail Kit Lite,beauty,349.0,130.95,0.205,2024-03-11,,PRDV103
+PRD-10042,Tatva Sunscreen SPF50 Max,beauty,1699.0,864.56,0.293,2025-05-29,,PRDV104
+PRD-10043,Dhruv Polo T-Shirt Lite,apparel,849.0,390.57,0.649,2025-09-25,,PRDV104
+PRD-10044,Kosha Ethnic Jacket Eco,apparel,1499.0,722.96,0.706,2024-02-06,,PRDV104
+PRD-10045,Aarna Hoodie Essential,apparel,399.0,171.08,0.883,2024-05-10,,PRDV111
+PRD-10046,Rasa Hoodie Eco,apparel,1099.0,505.34,0.629,2024-12-28,,PRDV102
+PRD-10047,Aarna Linen Shirt Classic,apparel,699.0,309.16,0.737,2023-08-22,,PRDV102
+PRD-10048,Trayi Hoodie Essential,apparel,1599.0,790.05,0.22,2023-07-31,,PRDV100
+PRD-10049,Veda Printed Dress Essential,apparel,1499.0,647.45,0.299,2026-07-03,,PRDV104
+PRD-10050,Prakriti Ethnic Jacket Classic,apparel,1799.0,942.37,1.125,2024-04-14,,PRDV106
+PRD-10051,Kosha Silk Saree Essential,apparel,849.0,415.31,0.685,2022-10-18,,PRDV107
+PRD-10052,Orbit Silk Saree Pro,apparel,1299.0,567.45,0.604,2022-10-19,,PRDV109
+PRD-10053,Kriti Body Lotion Classic,beauty,299.0,134.62,0.274,2023-07-30,,PRDV107
+PRD-10054,Prakriti Leggings Plus,apparel,799.0,334.25,0.229,2025-07-18,,PRDV102
+PRD-10055,Zoya Nail Kit Lite,beauty,1099.0,475.94,0.303,2024-03-20,,PRDV107
+PRD-10056,Rasa Body Lotion Classic,beauty,899.0,459.08,0.315,2024-02-12,,PRDV108
+PRD-10057,Zoya Leggings Plus,apparel,399.0,158.71,0.463,2024-05-01,,PRDV104
+PRD-10058,Nimbus Polo T-Shirt Eco,apparel,1599.0,718.74,0.975,2023-01-08,,PRDV104
+PRD-10059,Maya Face Serum Eco,beauty,1499.0,532.87,0.503,2026-08-17,,PRDV107
+PRD-10060,Dhruv Sunscreen SPF50 Eco,beauty,799.0,399.57,0.3,2025-01-29,,PRDV107
+PRD-10061,Trayi Printed Dress Plus,apparel,1499.0,771.43,0.253,2022-11-28,,PRDV106
+PRD-10062,Rasa Face Wash Plus,beauty,249.0,104.05,0.302,2026-07-24,,PRDV109
+PRD-10063,Maya Hair Oil Lite,beauty,1699.0,779.4,0.181,2025-01-24,,PRDV103
+PRD-10064,Dhruv Sunscreen SPF50 Classic,beauty,549.0,240.93,0.553,2023-10-16,,PRDV111
+PRD-10065,Kriti Track Pants Lite,apparel,999.0,438.82,0.672,2024-11-11,2026-04-01,PRDV110
+PRD-10066,Trayi Leggings Classic,apparel,1599.0,819.32,0.304,2024-01-05,,PRDV101
+PRD-10067,Indigo Loom Ethnic Jacket Plus,apparel,399.0,145.64,0.317,2024-05-02,,PRDV106
+PRD-10068,Aarna Printed Dress Lite,apparel,1199.0,534.57,0.289,2026-02-11,,PRDV103
+PRD-10069,Trayi Printed Dress Essential,apparel,3499.0,1477.45,0.778,2024-07-19,,PRDV110
+PRD-10070,Trayi Matte Lipstick Premium,beauty,799.0,399.13,0.197,2024-04-29,,PRDV106
+PRD-10071,Kosha Silk Saree Pro,apparel,2099.0,979.19,0.652,2023-12-24,,PRDV103
+PRD-10072,Rasa Hoodie Essential,apparel,1199.0,569.56,0.604,2022-11-13,,PRDV109
+PRD-10073,Orbit Face Serum Lite,beauty,649.0,245.07,0.206,2024-11-24,2026-09-03,PRDV103
+PRD-10074,Aarna Track Pants Plus,apparel,899.0,467.28,0.826,2026-07-28,,PRDV111
+PRD-10075,Nimbus Track Pants Essential,apparel,1799.0,827.99,0.501,2023-07-13,,PRDV107
+PRD-10076,Kriti Nail Kit Classic,beauty,199.0,85.32,0.585,2026-10-15,,PRDV106
+PRD-10077,Kosha Perfume Essential,beauty,399.0,141.4,0.217,2022-12-12,,PRDV103
+PRD-10078,Prakriti Cotton Kurta Essential,apparel,1099.0,575.39,0.646,2026-02-11,,PRDV104
+PRD-10079,Veda Printed Dress Max,apparel,699.0,341.51,0.863,2023-10-20,,PRDV111
+PRD-10080,Trayi Linen Shirt Classic,apparel,899.0,386.21,0.725,2023-05-02,,PRDV105
+PRD-10081,Maya Linen Shirt Pro,apparel,1099.0,548.96,0.409,2025-07-12,,PRDV102
+PRD-10082,Tatva Cotton Kurta Pro,apparel,899.0,460.4,0.555,2024-02-05,2026-06-04,PRDV106
+PRD-10083,Indigo Loom Silk Saree Eco,apparel,699.0,294.44,0.652,2024-11-14,,PRDV107
+PRD-10084,Veda Face Serum Eco,beauty,1399.0,696.08,0.099,2023-07-16,,PRDV111
+PRD-10085,Maya Silk Saree Essential,apparel,599.0,285.59,0.914,2023-10-26,,PRDV101
+PRD-10086,Zoya Hoodie Lite,apparel,699.0,321.18,1.091,2026-07-15,,PRDV103
+PRD-10087,Indigo Loom Polo T-Shirt Eco,apparel,449.0,170.22,0.707,2026-03-13,,PRDV105
+PRD-10088,Veda Printed Dress Lite,apparel,499.0,242.54,0.419,2023-02-10,,PRDV103
+PRD-10089,Kriti Sunscreen SPF50 Premium,beauty,399.0,144.19,0.083,2023-01-01,,PRDV104
+PRD-10090,Prakriti Nail Kit Classic,beauty,649.0,289.28,0.168,2026-09-22,,PRDV109
+PRD-10091,Rasa Matte Lipstick Eco,beauty,1699.0,857.68,0.286,2024-10-22,,PRDV101
+PRD-10092,Prakriti Hair Oil Pro,beauty,249.0,113.19,0.413,2024-12-28,,PRDV104
+PRD-10093,Tatva Matte Lipstick Essential,beauty,299.0,111.91,0.579,2025-11-18,,PRDV106
+PRD-10094,Zoya Hair Oil Max,beauty,249.0,81.84,0.2,2023-05-26,,PRDV104
+PRD-10095,Dhruv Cotton Kurta Lite,apparel,2699.0,1367.86,0.861,2022-12-01,,PRDV111
+PRD-10096,Tatva Hoodie Lite,apparel,2599.0,1373.46,0.384,2025-05-12,,PRDV105
+PRD-10097,Dhruv Track Pants Essential,apparel,1599.0,738.13,1.152,2024-04-12,,PRDV104
+PRD-10098,Rasa Linen Shirt Essential,apparel,1299.0,660.48,0.245,2024-12-25,,PRDV111
+PRD-10099,Orbit Hair Oil Max,beauty,349.0,114.38,0.383,2022-11-28,,PRDV102
+PRD-10100,Kosha Polo T-Shirt Pro,apparel,549.0,292.45,0.595,2023-09-07,,PRDV111
+PRD-10101,Saanjh Printed Dress Classic,apparel,2699.0,1239.6,0.206,2023-06-18,,PRDV106
+PRD-10102,Indigo Loom Cotton Kurta Max,apparel,2999.0,1572.47,0.608,2023-11-22,,PRDV105
+PRD-10103,Kriti Cotton Kurta Pro,apparel,349.0,165.69,0.492,2023-04-22,,PRDV103
+PRD-10104,Indigo Loom Polo T-Shirt Classic,apparel,849.0,368.32,1.183,2025-05-05,,PRDV110
+PRD-10105,Orbit Face Wash Pro,beauty,499.0,245.29,0.19,2024-12-24,,PRDV111
+PRD-10106,Veda Perfume Plus,beauty,2499.0,1192.75,0.241,2023-06-14,2026-05-31,PRDV103
+PRD-10107,Prakriti Face Serum Classic,beauty,1299.0,512.87,0.182,2025-08-20,,PRDV109
+PRD-10108,Veda Ethnic Jacket Lite,apparel,449.0,191.28,0.585,2025-01-02,,PRDV101
+PRD-10109,Veda Ethnic Jacket Lite,apparel,399.0,203.23,0.324,2024-08-11,,PRDV109
+PRD-10110,Trayi Hoodie Premium,apparel,1499.0,813.57,1.094,2023-06-04,,PRDV102
+PRD-10111,Dhruv Hoodie Plus,apparel,1599.0,761.47,0.815,2022-12-21,,PRDV101
+PRD-10112,Nimbus Polo T-Shirt Eco,apparel,1099.0,512.62,0.874,2025-02-28,,PRDV101
+PRD-10113,Indigo Loom Leggings Pro,apparel,749.0,295.87,0.99,2023-02-14,,PRDV107
+PRD-10114,Aarna Face Serum Classic,beauty,399.0,156.16,0.318,2024-10-26,,PRDV103
+PRD-10115,Maya Silk Saree Pro,apparel,599.0,245.48,0.314,2026-03-03,,PRDV105
+PRD-10116,Maya Leggings Max,apparel,449.0,204.3,0.911,2024-04-08,,PRDV109
+PRD-10117,Kosha Face Wash Premium,beauty,1899.0,874.63,0.245,2024-10-23,,PRDV101
+PRD-10118,Rasa Nail Kit Plus,beauty,1699.0,717.35,0.437,2024-03-14,2026-08-20,PRDV104
+PRD-10119,Kriti Silk Saree Premium,apparel,699.0,276.93,1.031,2026-09-28,,PRDV100
+PRD-10120,Dhruv Matte Lipstick Max,beauty,2399.0,956.05,0.228,2024-06-21,,PRDV107

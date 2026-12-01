@@ -1,0 +1,59 @@
+{
+  "tenant_A_full": {
+    "store": "UrbanCart",
+    "date_range": [
+      "2024-11-01",
+      "2026-10-31"
+    ],
+    "skus": 180,
+    "vendors": 22,
+    "customers": 42092,
+    "orders": 114613,
+    "order_lines": 159373,
+    "lines_per_order": 1.391,
+    "late_delivery_rate": 0.1095,
+    "return_rate_delivered": 0.1156,
+    "cancel_rate_orders": 0.0361,
+    "rto_rate_orders": 0.0276,
+    "net_margin": 0.1815,
+    "returns_censored_at_snapshot": 142
+  },
+  "tenant_B_partial": {
+    "store": "StyleKart",
+    "date_range": [
+      "2025-04-01",
+      "2026-10-31"
+    ],
+    "skus": 120,
+    "vendors": 12,
+    "customers": 16891,
+    "orders": 45264,
+    "order_lines": 62878,
+    "lines_per_order": 1.389,
+    "late_delivery_rate": 0.1044,
+    "return_rate_delivered": 0.1413,
+    "cancel_rate_orders": 0.0357,
+    "rto_rate_orders": 0.0275,
+    "net_margin": 0.3644,
+    "returns_censored_at_snapshot": 85
+  },
+  "tenant_C_minimal": {
+    "store": "HomeNest",
+    "date_range": [
+      "2025-11-01",
+      "2026-10-31"
+    ],
+    "skus": 50,
+    "vendors": 6,
+    "customers": 6760,
+    "orders": 18598,
+    "order_lines": 25898,
+    "lines_per_order": 1.393,
+    "late_delivery_rate": 0.126,
+    "return_rate_delivered": 0.073,
+    "cancel_rate_orders": 0.0366,
+    "rto_rate_orders": 0.0295,
+    "net_margin": 0.1683,
+    "returns_censored_at_snapshot": 15
+  }
+}

@@ -1,0 +1,23 @@
+vendor_id,vendor_name,warehouse_zone,warehouse_city,shipping_cost_per_kg,onboarded_date
+UCV100,Laxmi Traders,East,Kolkata,32.38,2023-02-09
+UCV101,Shree Distributors,West,Mumbai,32.29,2024-04-28
+UCV102,Balaji Logistics,South,Bengaluru,38.14,2024-01-19
+UCV103,Vishal Logistics,West,Mumbai,60.86,2024-07-29
+UCV104,Royal Supply Co,North,Delhi NCR,36.42,2021-06-28
+UCV105,Sunrise Exports,East,Kolkata,54.71,2023-12-18
+UCV106,Krishna Mart,South,Bengaluru,56.32,2021-06-11
+UCV107,Krishna Logistics,West,Mumbai,73.41,2023-05-28
+UCV108,Laxmi Distributors,East,Kolkata,49.54,2020-12-05
+UCV109,Apex Retail,North,Delhi NCR,64.4,2022-12-02
+UCV110,Prime Mart,South,Bengaluru,29.64,2022-05-03
+UCV111,Om Wholesale,South,Bengaluru,58.3,2023-07-22
+UCV112,Balaji Industries,West,Mumbai,74.07,2024-08-19
+UCV113,Apex Exports,North,Delhi NCR,30.23,2023-05-05
+UCV114,Sai Retail,East,Kolkata,70.66,2020-10-30
+UCV115,Metro Mart,West,Mumbai,35.32,2024-05-29
+UCV116,Om Wholesale,West,Mumbai,59.74,2021-06-21
+UCV117,Metro Industries,West,Mumbai,29.19,2022-06-12
+UCV118,Balaji Exports,South,Bengaluru,30.89,2021-11-11
+UCV119,Sai Traders,West,Mumbai,34.33,2020-11-27
+UCV120,Balaji Exports,West,Mumbai,70.36,2023-04-30
+UCV121,Galaxy Distributors,West,Mumbai,64.8,2022-04-11

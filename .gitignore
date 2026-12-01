@@ -1,0 +1,58 @@
+# Data
+# CSVs are ignored by default so store data or uploads never get committed by accident.
+*.csv
+# Our synthetic dataset is the exception: it is tracked, including the _truth/ answer keys.
+!data/synthetic_data/**/*.csv
+# Olist is downloaded from Kaggle, see data/README.md.
+data/olist/
+# Scratch output, e.g. generate_synthetic_data.py --out ./tmp
+tmp/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Trained models (rebuilt by the training scripts)
+*.pkl
+*.joblib
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+
+# Java / Spring Boot (Maven)
+target/
+*.class
+hs_err_pid*.log
+replay_pid*.log
+
+# Node / React (Vite)
+node_modules/
+dist/
+build/
+*.local
+npm-debug.log*
+
+# Logs and reports
+*.log
+validation_report.txt
+
+# Editors
+.idea/
+*.iml
+.vscode/
+
+# Operating systems
+.DS_Store
+Thumbs.db
+desktop.ini

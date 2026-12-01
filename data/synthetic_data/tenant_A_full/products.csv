@@ -1,0 +1,181 @@
+sku_id,product_name,category,list_price,unit_cost,weight_kg,launch_date,discontinued_date,primary_vendor_id
+UC-ELE-1001,Tatva Wireless Earbuds Max,electronics,7499.0,5210.71,0.414,2026-09-23,,UCV104
+UC-ELE-1002,Aarna LED Desk Lamp Max,electronics,1299.0,1060.97,2.108,2026-09-28,,UCV101
+UC-SPO-1003,Maya Dumbbell Pair Premium,sports,449.0,227.19,5.59,2024-06-29,,UCV120
+UC-APP-1004,Orbit Polo T-Shirt Eco,apparel,1799.0,814.23,0.843,2022-12-22,,UCV109
+UC-SPO-1005,Maya Resistance Bands Eco,sports,999.0,676.14,4.243,2025-05-11,,UCV107
+UC-APP-1006,Maya Silk Saree Max,apparel,699.0,284.76,1.172,2024-02-02,,UCV109
+UC-APP-1007,Kosha Hoodie Premium,apparel,2699.0,1238.7,0.897,2025-01-31,,UCV109
+UC-BEA-1008,Rasa Hair Oil Lite,beauty,2399.0,831.76,0.207,2022-06-04,,UCV117
+UC-APP-1009,Tatva Leggings Eco,apparel,549.0,272.58,0.307,2024-12-05,,UCV110
+UC-HOM-1010,Maya Non-stick Tawa Classic,home,3699.0,1732.36,6.369,2022-11-07,,UCV112
+UC-HOM-1011,Tatva Non-stick Tawa Lite,home,949.0,491.7,3.45,2023-11-06,2026-04-16,UCV108
+UC-SPO-1012,Aarna Skipping Rope Eco,sports,599.0,313.56,3.16,2023-04-06,,UCV104
+UC-HOM-1013,Trayi Steel Cookware Set Plus,home,1099.0,610.8,8.291,2022-06-30,,UCV108
+UC-SPO-1014,Veda Badminton Racket Eco,sports,2099.0,1273.7,1.803,2025-02-28,,UCV119
+UC-HOM-1015,Orbit Cushion Cover Premium,home,1699.0,777.83,2.662,2023-10-13,,UCV115
+UC-ELE-1016,Prakriti LED Desk Lamp Essential,electronics,2799.0,2004.32,2.853,2024-05-03,,UCV116
+UC-SPO-1017,Kriti Gym Bag Essential,sports,849.0,563.1,5.956,2023-08-24,,UCV115
+UC-APP-1018,Nimbus Track Pants Essential,apparel,1499.0,612.77,0.494,2025-05-09,,UCV105
+UC-HOM-1019,Veda Non-stick Tawa Plus,home,299.0,164.25,3.026,2023-10-11,,UCV109
+UC-APP-1020,Trayi Silk Saree Essential,apparel,749.0,372.1,0.406,2024-02-07,,UCV100
+UC-APP-1021,Veda Silk Saree Classic,apparel,649.0,254.44,0.637,2022-07-17,,UCV100
+UC-ELE-1022,Zoya Power Bank Essential,electronics,1399.0,1057.33,2.792,2026-10-12,,UCV101
+UC-ELE-1023,Nimbus Mixer Grinder Classic,electronics,549.0,458.56,0.28,2023-12-26,,UCV116
+UC-APP-1024,Zoya Track Pants Max,apparel,1399.0,511.46,0.745,2022-06-16,,UCV103
+UC-ELE-1025,Aarna Bluetooth Speaker Eco,electronics,3499.0,2716.99,1.983,2022-06-14,,UCV101
+UC-HOM-1026,Saanjh Cushion Cover Classic,home,249.0,157.4,4.425,2023-03-31,,UCV103
+UC-APP-1027,Zoya Hoodie Pro,apparel,2599.0,1205.01,0.552,2022-12-27,,UCV110
+UC-ELE-1028,Dhruv Power Bank Max,electronics,3799.0,2938.62,0.993,2024-05-28,,UCV110
+UC-BEA-1029,Indigo Loom Face Serum Pro,beauty,899.0,377.33,0.429,2026-08-16,,UCV100
+UC-APP-1030,Saanjh Polo T-Shirt Lite,apparel,349.0,164.44,0.94,2022-11-14,2026-03-07,UCV119
+UC-ELE-1031,Orbit LED Desk Lamp Classic,electronics,9999.0,7971.51,1.185,2023-03-02,,UCV104
+UC-APP-1032,Trayi Slim Fit Jeans Classic,apparel,999.0,393.92,0.736,2023-06-10,,UCV109
+UC-APP-1033,Orbit Hoodie Premium,apparel,849.0,437.86,0.549,2022-07-14,2026-02-18,UCV112
+UC-APP-1034,Maya Slim Fit Jeans Pro,apparel,2299.0,906.23,0.445,2023-09-12,,UCV113
+UC-SPO-1035,Aarna Cycling Gloves Eco,sports,649.0,449.83,4.595,2024-03-14,,UCV107
+UC-HOM-1036,Dhruv Curtain Pair Plus,home,399.0,185.56,7.491,2026-07-29,,UCV108
+UC-ELE-1037,Rasa Power Bank Lite,electronics,649.0,475.22,3.212,2025-02-13,,UCV105
+UC-SPO-1038,Nimbus Dumbbell Pair Eco,sports,3099.0,1640.48,4.897,2023-03-19,,UCV104
+UC-APP-1039,Maya Ethnic Jacket Classic,apparel,599.0,243.24,0.428,2023-05-12,,UCV110
+UC-APP-1040,Rasa Silk Saree Premium,apparel,499.0,220.54,0.644,2022-09-09,,UCV109
+UC-APP-1041,Aarna Slim Fit Jeans Plus,apparel,999.0,386.12,0.554,2024-03-31,,UCV102
+UC-APP-1042,Aarna Track Pants Pro,apparel,1099.0,485.84,0.581,2024-04-24,,UCV109
+UC-APP-1043,Maya Slim Fit Jeans Max,apparel,2699.0,1133.04,0.52,2023-08-09,,UCV119
+UC-HOM-1044,Zoya Curtain Pair Classic,home,299.0,157.61,8.567,2023-08-16,,UCV108
+UC-BEA-1045,Nimbus Shampoo Max,beauty,2199.0,1055.84,0.565,2026-06-09,,UCV114
+UC-ELE-1046,Indigo Loom LED Desk Lamp Pro,electronics,15499.0,11145.21,0.868,2022-06-10,,UCV110
+UC-SPO-1047,Zoya Resistance Bands Essential,sports,449.0,293.05,1.44,2024-12-14,,UCV119
+UC-BEA-1048,Veda Nail Kit Essential,beauty,499.0,239.34,0.409,2023-11-03,,UCV114
+UC-SPO-1049,Maya Resistance Bands Lite,sports,649.0,365.19,5.742,2024-01-05,,UCV111
+UC-BEA-1050,Tatva Hair Oil Plus,beauty,399.0,187.54,0.32,2023-03-15,,UCV117
+UC-HOM-1051,Aarna Cushion Cover Classic,home,849.0,433.56,2.015,2024-02-12,2026-01-13,UCV115
+UC-APP-1052,Kosha Leggings Classic,apparel,2199.0,995.39,0.904,2022-07-09,,UCV112
+UC-APP-1053,Saanjh Leggings Classic,apparel,3699.0,1437.86,0.752,2023-07-05,,UCV109
+UC-ELE-1054,Tatva Mixer Grinder Plus,electronics,11999.0,8938.2,0.276,2022-06-04,,UCV104
+UC-APP-1055,Nimbus Leggings Eco,apparel,749.0,385.65,0.49,2024-03-10,,UCV109
+UC-HOM-1056,Nimbus Cushion Cover Plus,home,3099.0,1551.51,4.157,2022-10-15,,UCV112
+UC-APP-1057,Kriti Ethnic Jacket Plus,apparel,449.0,229.69,0.213,2022-07-22,,UCV105
+UC-HOM-1058,Aarna Diya Set Plus,home,1199.0,662.89,3.149,2023-10-27,,UCV112
+UC-ELE-1059,Orbit Wireless Earbuds Essential,electronics,6499.0,4771.65,0.486,2024-03-20,2025-11-18,UCV117
+UC-ELE-1060,Nimbus Power Bank Premium,electronics,3399.0,2514.6,2.52,2023-01-28,2026-02-15,UCV117
+UC-APP-1061,Tatva Ethnic Jacket Max,apparel,449.0,219.25,0.293,2023-09-11,,UCV105
+UC-BEA-1062,Saanjh Kajal Lite,beauty,1199.0,588.54,0.5,2022-10-24,,UCV117
+UC-BEA-1063,Saanjh Sunscreen SPF50 Premium,beauty,299.0,133.78,0.596,2023-09-12,,UCV118
+UC-ELE-1064,Rasa Mixer Grinder Max,electronics,2399.0,1774.11,0.128,2022-06-23,,UCV117
+UC-ELE-1065,Kosha Keyboard Lite,electronics,699.0,486.0,0.801,2024-08-26,2026-02-28,UCV105
+UC-HOM-1066,Tatva Steel Cookware Set Classic,home,5499.0,3323.85,3.333,2024-09-19,,UCV109
+UC-APP-1067,Dhruv Silk Saree Lite,apparel,549.0,219.63,0.259,2022-06-10,,UCV119
+UC-HOM-1068,Rasa Cushion Cover Classic,home,349.0,157.46,4.74,2025-09-19,,UCV112
+UC-ELE-1069,Zoya Power Bank Max,electronics,949.0,692.1,3.009,2022-09-08,,UCV101
+UC-BEA-1070,Dhruv Nail Kit Pro,beauty,299.0,127.03,0.498,2023-04-19,,UCV114
+UC-HOM-1071,Kosha Ceramic Dinner Set Max,home,699.0,416.07,7.831,2022-11-26,,UCV108
+UC-ELE-1072,Kosha Mixer Grinder Plus,electronics,18999.0,15054.42,1.199,2022-07-11,,UCV110
+UC-APP-1073,Kosha Slim Fit Jeans Essential,apparel,799.0,314.15,1.172,2024-12-12,,UCV109
+UC-ELE-1074,Kriti Bluetooth Speaker Classic,electronics,13499.0,11291.01,0.862,2022-07-25,,UCV110
+UC-APP-1075,Maya Hoodie Premium,apparel,2199.0,1061.94,0.713,2023-07-17,,UCV100
+UC-BEA-1076,Orbit Perfume Plus,beauty,1199.0,444.54,0.132,2026-09-15,,UCV118
+UC-BEA-1077,Saanjh Shampoo Essential,beauty,249.0,115.17,0.344,2022-07-17,,UCV118
+UC-ELE-1078,Kosha Mixer Grinder Plus,electronics,17499.0,14580.51,3.498,2024-09-14,2026-09-26,UCV101
+UC-APP-1079,Prakriti Linen Shirt Pro,apparel,349.0,179.56,0.921,2022-10-18,,UCV110
+UC-ELE-1080,Maya Smartwatch Pro,electronics,799.0,619.86,1.995,2024-03-03,,UCV116
+UC-BEA-1081,Veda Kajal Plus,beauty,199.0,93.42,0.553,2026-05-30,,UCV118
+UC-HOM-1082,Kriti Curtain Pair Max,home,399.0,197.83,3.051,2022-10-03,,UCV109
+UC-APP-1083,Saanjh Silk Saree Lite,apparel,799.0,294.49,0.317,2023-01-25,,UCV105
+UC-APP-1084,Nimbus Ethnic Jacket Plus,apparel,649.0,323.47,0.631,2023-07-25,,UCV100
+UC-ELE-1085,Veda Webcam Lite,electronics,549.0,451.13,3.44,2024-05-04,,UCV117
+UC-BEA-1086,Prakriti Face Serum Lite,beauty,249.0,88.8,0.401,2024-07-24,,UCV100
+UC-ELE-1087,Dhruv Bluetooth Speaker Essential,electronics,2799.0,2316.93,2.371,2023-08-31,,UCV110
+UC-HOM-1088,Prakriti Non-stick Tawa Classic,home,599.0,292.47,1.038,2023-12-12,,UCV109
+UC-HOM-1089,Indigo Loom Curtain Pair Premium,home,1099.0,521.32,6.628,2023-11-20,,UCV101
+UC-APP-1090,Prakriti Linen Shirt Eco,apparel,1199.0,564.89,0.505,2025-05-21,,UCV112
+UC-ELE-1091,Nimbus Wireless Earbuds Eco,electronics,20999.0,15391.99,2.487,2024-05-15,,UCV117
+UC-ELE-1092,Veda Keyboard Essential,electronics,4499.0,3481.62,0.434,2024-06-14,,UCV116
+UC-ELE-1093,Indigo Loom Mixer Grinder Essential,electronics,23999.0,18334.39,1.761,2023-07-28,,UCV117
+UC-SPO-1094,Kosha Gym Bag Pro,sports,1399.0,888.53,4.334,2023-03-23,,UCV111
+UC-APP-1095,Nimbus Cotton Kurta Eco,apparel,1199.0,535.71,0.279,2026-07-26,,UCV119
+UC-SPO-1096,Dhruv Cricket Bat Premium,sports,449.0,271.84,3.647,2022-08-20,,UCV107
+UC-ELE-1097,Indigo Loom Trimmer Plus,electronics,3599.0,2862.17,1.752,2025-10-10,,UCV121
+UC-ELE-1098,Dhruv Bluetooth Speaker Max,electronics,599.0,415.54,3.361,2023-12-21,,UCV104
+UC-BEA-1099,Rasa Shampoo Premium,beauty,999.0,422.31,0.088,2025-01-07,,UCV114
+UC-ELE-1100,Kriti Bluetooth Speaker Essential,electronics,949.0,732.1,0.778,2023-12-29,,UCV117
+UC-APP-1101,Trayi Track Pants Plus,apparel,649.0,311.93,0.549,2022-08-22,,UCV119
+UC-HOM-1102,Tatva Storage Box Classic,home,5499.0,3022.9,1.001,2022-12-31,,UCV103
+UC-APP-1103,Orbit Printed Dress Classic,apparel,2899.0,1579.06,0.801,2023-02-21,,UCV110
+UC-SPO-1104,Nimbus Cycling Gloves Plus,sports,1299.0,765.23,1.876,2022-07-02,,UCV120
+UC-ELE-1105,Saanjh Smartwatch Essential,electronics,1199.0,974.43,2.74,2024-01-19,,UCV104
+UC-SPO-1106,Trayi Resistance Bands Premium,sports,5499.0,3242.74,4.927,2024-11-17,,UCV115
+UC-HOM-1107,Saanjh Storage Box Plus,home,3299.0,1653.13,8.198,2026-09-18,,UCV103
+UC-BEA-1108,Nimbus Face Wash Pro,beauty,449.0,149.15,0.356,2026-08-03,,UCV100
+UC-HOM-1109,Orbit Curtain Pair Max,home,3199.0,1799.51,5.414,2023-07-18,,UCV112
+UC-APP-1110,Kosha Leggings Plus,apparel,349.0,185.97,0.274,2025-04-08,,UCV112
+UC-SPO-1111,Maya Skipping Rope Plus,sports,1099.0,662.3,3.145,2023-02-23,,UCV107
+UC-HOM-1112,Saanjh Cotton Bedsheet Essential,home,1599.0,765.98,3.68,2024-11-11,,UCV115
+UC-ELE-1113,Zoya Smartwatch Eco,electronics,9499.0,6571.47,2.686,2023-07-13,,UCV104
+UC-SPO-1114,Saanjh Resistance Bands Plus,sports,2599.0,1772.05,3.891,2022-08-05,,UCV107
+UC-HOM-1115,Nimbus Cushion Cover Plus,home,3399.0,1984.53,5.882,2024-07-26,,UCV109
+UC-ELE-1116,Prakriti Trimmer Lite,electronics,3199.0,2645.25,2.479,2024-06-09,,UCV105
+UC-APP-1117,Trayi Ethnic Jacket Premium,apparel,1799.0,686.84,0.32,2025-02-08,,UCV109
+UC-ELE-1118,Orbit USB-C Charger Max,electronics,14999.0,11694.08,0.385,2023-12-13,,UCV121
+UC-BEA-1119,Tatva Sunscreen SPF50 Classic,beauty,1799.0,648.27,0.245,2026-09-15,,UCV117
+UC-APP-1120,Kriti Hoodie Max,apparel,2399.0,971.21,0.27,2026-05-01,,UCV110
+UC-ELE-1121,Kriti Keyboard Premium,electronics,899.0,596.71,2.822,2022-12-27,,UCV104
+UC-HOM-1122,Zoya Ceramic Dinner Set Max,home,1099.0,613.31,7.279,2023-06-27,,UCV101
+UC-ELE-1123,Orbit Bluetooth Speaker Max,electronics,7999.0,6015.22,1.932,2025-10-02,,UCV105
+UC-ELE-1124,Kriti USB-C Charger Eco,electronics,949.0,728.05,2.047,2024-08-01,,UCV105
+UC-APP-1125,Rasa Silk Saree Plus,apparel,1999.0,867.44,0.552,2026-03-26,,UCV103
+UC-BEA-1126,Trayi Kajal Eco,beauty,299.0,147.83,0.461,2026-02-04,,UCV117
+UC-APP-1127,Kriti Leggings Premium,apparel,399.0,172.25,0.411,2022-07-15,,UCV103
+UC-ELE-1128,Kriti USB-C Charger Lite,electronics,1499.0,1158.34,0.424,2025-06-18,,UCV104
+UC-APP-1129,Veda Hoodie Classic,apparel,449.0,192.75,0.497,2023-05-18,,UCV112
+UC-ELE-1130,Rasa Smartwatch Premium,electronics,1699.0,1355.59,2.699,2023-03-25,,UCV104
+UC-BEA-1131,Indigo Loom Body Lotion Eco,beauty,249.0,88.5,0.58,2024-03-04,,UCV114
+UC-SPO-1132,Kosha Yoga Mat Plus,sports,2199.0,1197.17,0.664,2023-02-23,,UCV106
+UC-APP-1133,Tatva Ethnic Jacket Pro,apparel,649.0,329.57,0.424,2026-05-26,,UCV112
+UC-ELE-1134,Saanjh Wireless Earbuds Essential,electronics,10999.0,9176.44,0.528,2022-09-04,,UCV121
+UC-HOM-1135,Prakriti Cushion Cover Lite,home,549.0,288.69,7.867,2023-04-25,,UCV101
+UC-ELE-1136,Dhruv LED Desk Lamp Pro,electronics,1399.0,1004.44,3.415,2024-12-24,,UCV101
+UC-SPO-1137,Aarna Yoga Mat Max,sports,2599.0,1317.11,1.214,2023-11-10,,UCV120
+UC-APP-1138,Veda Cotton Kurta Lite,apparel,1099.0,562.97,0.348,2024-05-05,,UCV100
+UC-APP-1139,Aarna Slim Fit Jeans Essential,apparel,849.0,359.22,1.009,2022-11-25,,UCV110
+UC-BEA-1140,Zoya Shampoo Max,beauty,249.0,122.34,0.423,2022-05-18,,UCV118
+UC-HOM-1141,Aarna Non-stick Tawa Classic,home,3899.0,2074.7,8.157,2023-12-12,,UCV103
+UC-SPO-1142,Zoya Dumbbell Pair Classic,sports,449.0,294.09,4.67,2024-12-06,,UCV111
+UC-APP-1143,Aarna Ethnic Jacket Premium,apparel,849.0,332.54,0.344,2025-03-09,,UCV109
+UC-APP-1144,Kriti Track Pants Max,apparel,1499.0,724.66,1.166,2024-03-07,,UCV110
+UC-APP-1145,Kriti Polo T-Shirt Essential,apparel,2699.0,1253.75,1.18,2022-09-03,,UCV110
+UC-SPO-1146,Nimbus Cricket Bat Eco,sports,3099.0,2088.81,5.645,2026-03-26,,UCV107
+UC-ELE-1147,Orbit Smartwatch Premium,electronics,10999.0,7724.25,1.967,2024-12-13,,UCV104
+UC-ELE-1148,Orbit Trimmer Lite,electronics,8999.0,7280.06,3.222,2024-05-06,,UCV110
+UC-APP-1149,Saanjh Cotton Kurta Essential,apparel,1699.0,780.92,0.319,2023-02-08,,UCV112
+UC-APP-1150,Nimbus Linen Shirt Essential,apparel,649.0,333.28,0.943,2024-05-07,,UCV110
+UC-APP-1151,Tatva Leggings Pro,apparel,399.0,193.55,0.578,2026-08-07,,UCV119
+UC-BEA-1152,Kriti Matte Lipstick Max,beauty,799.0,387.79,0.1,2026-08-25,,UCV114
+UC-APP-1153,Kriti Silk Saree Lite,apparel,1399.0,682.96,0.368,2023-12-09,,UCV112
+UC-BEA-1154,Saanjh Kajal Plus,beauty,399.0,172.73,0.384,2026-05-10,,UCV100
+UC-HOM-1155,Dhruv Cotton Bedsheet Essential,home,3899.0,1980.24,2.897,2023-03-04,,UCV115
+UC-APP-1156,Zoya Cotton Kurta Plus,apparel,1499.0,644.7,0.825,2024-09-13,,UCV112
+UC-APP-1157,Saanjh Ethnic Jacket Pro,apparel,699.0,330.87,0.307,2024-05-29,,UCV119
+UC-APP-1158,Zoya Leggings Max,apparel,699.0,327.87,0.752,2022-11-24,,UCV119
+UC-BEA-1159,Nimbus Kajal Max,beauty,549.0,216.39,0.552,2023-01-15,2026-02-14,UCV100
+UC-HOM-1160,Kriti Ceramic Dinner Set Classic,home,499.0,250.98,4.969,2026-10-10,,UCV101
+UC-BEA-1161,Kriti Hair Oil Premium,beauty,249.0,81.74,0.224,2025-01-21,,UCV118
+UC-HOM-1162,Maya Storage Box Pro,home,4199.0,2717.63,6.137,2026-04-20,,UCV103
+UC-APP-1163,Prakriti Leggings Plus,apparel,799.0,355.57,0.805,2025-08-14,,UCV119
+UC-BEA-1164,Kosha Nail Kit Premium,beauty,299.0,118.9,0.386,2023-11-30,,UCV100
+UC-SPO-1165,Trayi Badminton Racket Eco,sports,1799.0,1143.88,3.072,2026-06-27,,UCV120
+UC-APP-1166,Aarna Track Pants Pro,apparel,3399.0,1317.45,0.241,2024-01-29,,UCV113
+UC-ELE-1167,Tatva Trimmer Pro,electronics,5499.0,4523.85,1.244,2022-07-06,,UCV105
+UC-SPO-1168,Orbit Cricket Bat Classic,sports,849.0,502.56,4.466,2023-04-20,,UCV106
+UC-HOM-1169,Saanjh Cushion Cover Classic,home,699.0,336.44,8.866,2023-12-13,,UCV101
+UC-APP-1170,Kosha Slim Fit Jeans Pro,apparel,399.0,198.72,1.055,2022-07-03,,UCV110
+UC-APP-1171,Kriti Polo T-Shirt Eco,apparel,1399.0,613.32,1.111,2023-06-12,,UCV100
+UC-APP-1172,Saanjh Ethnic Jacket Plus,apparel,2999.0,1647.44,0.673,2025-06-02,,UCV110
+UC-SPO-1173,Saanjh Football Plus,sports,4799.0,2978.1,2.688,2025-06-12,,UCV120
+UC-BEA-1174,Saanjh Face Serum Lite,beauty,1199.0,510.76,0.213,2022-12-04,,UCV100
+UC-APP-1175,Orbit Leggings Plus,apparel,599.0,323.47,0.87,2023-10-23,,UCV109
+UC-HOM-1176,Dhruv Cushion Cover Pro,home,1899.0,1170.86,6.234,2023-03-04,,UCV112
+UC-APP-1177,Trayi Slim Fit Jeans Essential,apparel,2299.0,1129.96,1.066,2024-03-05,,UCV113
+UC-APP-1178,Tatva Slim Fit Jeans Eco,apparel,949.0,418.38,0.873,2023-01-06,,UCV100
+UC-HOM-1179,Dhruv Non-stick Tawa Max,home,1299.0,597.39,8.633,2023-01-01,,UCV108
+UC-APP-1180,Kosha Hoodie Premium,apparel,2099.0,949.42,0.347,2025-10-23,,UCV119

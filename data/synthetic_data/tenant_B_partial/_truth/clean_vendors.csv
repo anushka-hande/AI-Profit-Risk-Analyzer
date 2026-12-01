@@ -1,0 +1,13 @@
+vendor_id,vendor_name,warehouse_zone,warehouse_city,shipping_cost_per_kg,onboarded_date
+PRDV100,Galaxy Retail,West,Mumbai,29.38,2022-09-02
+PRDV101,Vishal Industries,West,Mumbai,54.05,2022-12-28
+PRDV102,Krishna Retail,South,Bengaluru,41.27,2023-08-23
+PRDV103,Krishna Exports,South,Bengaluru,53.51,2024-03-01
+PRDV104,Sunrise Enterprises,North,Delhi NCR,45.87,2023-03-08
+PRDV105,Sai Exports,West,Mumbai,46.92,2023-11-07
+PRDV106,Royal Mart,West,Mumbai,72.06,2021-12-21
+PRDV107,Shree Supply Co,South,Bengaluru,72.37,2022-11-04
+PRDV108,Supreme Enterprises,North,Delhi NCR,36.11,2021-11-07
+PRDV109,Krishna Wholesale,East,Kolkata,39.6,2025-01-13
+PRDV110,Balaji Supply Co,North,Delhi NCR,74.27,2022-05-04
+PRDV111,Royal Exports,South,Bengaluru,54.13,2024-07-19

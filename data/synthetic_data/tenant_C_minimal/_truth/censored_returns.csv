@@ -1,0 +1,16 @@
+order_line_id,sku_id,true_return_date,true_return_reason
+HN-O117556-L1,HN-027,2026-11-01,defective
+HN-O117571-L1,HN-043,2026-11-01,defective
+HN-O117751-L1,HN-002,2026-11-04,defective
+HN-O117772-L1,HN-001,2026-11-02,defective
+HN-O117773-L1,HN-021,2026-11-03,not_as_described
+HN-O117823-L1,HN-043,2026-11-01,defective
+HN-O117875-L1,HN-021,2026-11-04,defective
+HN-O117877-L2,HN-035,2026-11-03,changed_mind
+HN-O117917-L2,HN-044,2026-11-04,defective
+HN-O117946-L1,HN-038,2026-11-04,not_as_described
+HN-O117954-L1,HN-001,2026-11-04,defective
+HN-O117982-L2,HN-004,2026-11-02,damaged
+HN-O118037-L1,HN-021,2026-11-04,changed_mind
+HN-O118107-L2,HN-035,2026-11-02,damaged
+HN-O118296-L1,HN-026,2026-11-07,defective

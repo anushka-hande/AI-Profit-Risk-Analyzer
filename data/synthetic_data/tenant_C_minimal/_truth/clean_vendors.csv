@@ -1,0 +1,7 @@
+vendor_id,vendor_name,warehouse_zone,warehouse_city,shipping_cost_per_kg,onboarded_date
+HNV100,Galaxy Exports,North,Delhi NCR,71.28,2022-09-19
+HNV101,Vishal Logistics,West,Mumbai,54.18,2024-12-12
+HNV102,Krishna Enterprises,South,Bengaluru,67.75,2022-06-03
+HNV103,Prime Industries,North,Delhi NCR,53.12,2022-11-10
+HNV104,Shree Industries,South,Bengaluru,39.68,2025-08-08
+HNV105,Sunrise Distributors,North,Delhi NCR,40.42,2025-05-12
