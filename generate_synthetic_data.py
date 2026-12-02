@@ -371,6 +371,46 @@ def simulate_prices(products, days, events, rng):
     return list_price, unit_cost, discount, traffic, selling_price
 
 
+def simulate_demand(cfg, products, days, discount, traffic, scale, rng):
+    """Number of order lines each SKU gets on each day (rows = days, columns = SKUs)."""
+    n_days = len(days)
+    day_index = np.arange(n_days)[:, None]
+
+    # Seasonality per category: monthly pattern x Diwali (ramp-up, then a short lull) x wedding season.
+    is_wedding_season = wedding_mask(days)
+    season_by_category = {}
+    for category in cfg["categories"]:
+        spec = CATEGORIES[category]
+        category_season = daily_profile(spec["monthly"], days) * festive_mult(days, spec["festive_amp"])
+        if spec["wedding"]:
+            category_season *= np.where(is_wedding_season, 1.10, 1.0)
+        season_by_category[category] = category_season
+    season = np.stack([season_by_category[category] for category in products.category], axis=1)
+
+    weekday = WEEKDAY_MULT[days.dayofweek.values]
+    payday = np.where(days.day.values <= 5, 1.05, 1.0)  # 5% more sales on the 1st-5th of the month
+    growth = (1 + cfg["growth"]) ** (np.arange(n_days) / 365.0)
+    calendar = weekday * payday * growth
+
+    # A SKU ramps up over its first weeks after launch and stops selling once discontinued.
+    days_since_launch = day_index - products.launch_idx.values[None, :]
+    lifecycle = np.where(days_since_launch < 0, 0.0, 1 / (1 + np.exp(-(days_since_launch - 12) / 4.0)))
+    lifecycle *= day_index < products.discontinued_idx.values[None, :]
+
+    price_effect = (1 - discount) ** products.elasticity.values[None, :]
+    expected_lines = (products.base_demand_weight.values[None, :] * season * calendar[:, None]
+                      * price_effect * lifecycle * traffic)
+    # Scale to the target size; about 5% of lines are later lost to cancellation.
+    target_lines = cfg["target_lines"] * scale / 0.95
+    expected_lines *= target_lines / expected_lines.sum()
+
+    # Negative binomial: like Poisson, but with the extra day-to-day spread that real sales show.
+    dispersion = 2.5
+    with np.errstate(divide="ignore", invalid="ignore"):
+        success_probability = np.where(expected_lines > 0, dispersion / (dispersion + expected_lines), 1.0)
+        return rng.negative_binomial(dispersion, success_probability)
+
+
 # ----------------------------------------------------------------------------------------
 # Core simulation
 # ----------------------------------------------------------------------------------------
@@ -383,34 +423,9 @@ def simulate(cfg: dict, scale: float = 1.0) -> dict:
     vendors = make_vendors(cfg, rng, cats_used)
     prod = make_products(cfg, rng, days, vendors)
     vendors = assign_problem_vendors(cfg, rng, vendors, prod)
-    di = np.arange(D)[:, None]
     events = build_events(years)
     list_price, unit_cost, disc, traffic, selling_price = simulate_prices(prod, days, events, rng)
-
-    # ---- demand intensity --------------------------------------------------------------
-    cat_season = {}
-    wed = wedding_mask(days)
-    for c in cats_used:
-        spec = CATEGORIES[c]
-        s = daily_profile(spec["monthly"], days) * festive_mult(days, spec["festive_amp"])
-        if spec["wedding"]:
-            s *= np.where(wed, 1.10, 1.0)
-        cat_season[c] = s
-    season = np.stack([cat_season[c] for c in prod.category], axis=1)
-    weekday = WEEKDAY_MULT[days.dayofweek.values]
-    payday = np.where(days.day.values <= 5, 1.05, 1.0)
-    growth = (1 + cfg["growth"]) ** (np.arange(D) / 365.0)
-    age = di - prod.launch_idx.values[None, :]
-    life = np.where(age < 0, 0.0, 1 / (1 + np.exp(-(age - 12) / 4.0)))
-    life *= di < prod.discontinued_idx.values[None, :]
-    price_eff = (1 - disc) ** prod.elasticity.values[None, :]
-    lam = (prod.base_demand_weight.values[None, :] * season * (weekday * payday * growth)[:, None]
-           * price_eff * life * traffic)
-    target = cfg["target_lines"] * scale / 0.95          # ~5% of lines lost to cancellation
-    lam *= target / lam.sum()
-    k = 2.5                                                # negative-binomial overdispersion
-    with np.errstate(divide="ignore", invalid="ignore"):
-        lines_mat = rng.negative_binomial(k, np.where(lam > 0, k / (k + lam), 1.0))
+    lines_mat = simulate_demand(cfg, prod, days, disc, traffic, scale, rng)
 
     # ---- explode to order lines, shuffle within day, group into baskets ----------------
     d_idx, s_idx = np.nonzero(lines_mat)
