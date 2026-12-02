@@ -337,6 +337,40 @@ def make_products(cfg, rng, days, vendors):
     return p
 
 
+def simulate_prices(products, days, events, rng):
+    """Price, cost, discount and sale-traffic boost for every day (rows) and SKU (columns)."""
+    n_days, n_skus = len(days), len(products)
+    day_index = np.arange(n_days)[:, None]
+    after_price_change = day_index >= products.price_change_idx.values[None, :]
+    new_list_price = indian_price(products.base_list_price.values * products.price_change_factor.values)
+    list_price = np.where(after_price_change, new_list_price, products.base_list_price.values)
+    # After a price change, cost moves 80% as much as the list price.
+    cost_factor = 1 + (products.price_change_factor.values - 1) * 0.8
+    new_unit_cost = np.round(products.base_unit_cost.values * cost_factor, 2)
+    unit_cost = np.where(after_price_change, new_unit_cost, products.base_unit_cost.values)
+
+    discount = np.zeros((n_days, n_skus))
+    traffic = np.ones((n_days, n_skus))
+    for event in events:
+        in_event = (days >= event["start"]) & (days <= event["end"])
+        if not in_event.any():
+            continue
+        for sku in range(n_skus):
+            category = products.category.iat[sku]
+            if event["cats"] is not None and category not in event["cats"]:
+                continue
+            traffic[in_event, sku] *= event["traffic"]
+            discount_options = event["disc"].get(category, event["disc"].get("*"))
+            if discount_options and rng.random() < 0.75:  # not every SKU joins every sale
+                chosen = rng.choice(discount_options)
+                discount[in_event, sku] = np.maximum(discount[in_event, sku], chosen)
+
+    lightning_deal = (rng.random((n_days, n_skus)) < 0.025) & (discount == 0)
+    discount[lightning_deal] = rng.choice([0.05, 0.10], size=lightning_deal.sum())
+    selling_price = np.round(list_price * (1 - discount))
+    return list_price, unit_cost, discount, traffic, selling_price
+
+
 # ----------------------------------------------------------------------------------------
 # Core simulation
 # ----------------------------------------------------------------------------------------
@@ -349,34 +383,9 @@ def simulate(cfg: dict, scale: float = 1.0) -> dict:
     vendors = make_vendors(cfg, rng, cats_used)
     prod = make_products(cfg, rng, days, vendors)
     vendors = assign_problem_vendors(cfg, rng, vendors, prod)
-    S = len(prod)
     di = np.arange(D)[:, None]
-
-    # ---- prices & discounts (day x sku) -------------------------------------------------
-    chg = di >= prod.price_change_idx.values[None, :]
-    list_price = np.where(chg, indian_price(prod.base_list_price.values * prod.price_change_factor.values),
-                          prod.base_list_price.values)
-    unit_cost = np.where(chg, np.round(prod.base_unit_cost.values *
-                                       (1 + (prod.price_change_factor.values - 1) * 0.8), 2),
-                         prod.base_unit_cost.values)
-    disc = np.zeros((D, S))
-    traffic = np.ones((D, S))
     events = build_events(years)
-    for ev in events:
-        m = (days >= ev["start"]) & (days <= ev["end"])
-        if not m.any():
-            continue
-        for s in range(S):
-            c = prod.category.iat[s]
-            if ev["cats"] is not None and c not in ev["cats"]:
-                continue
-            traffic[m, s] *= ev["traffic"]
-            opts = ev["disc"].get(c, ev["disc"].get("*"))
-            if opts and rng.random() < 0.75:
-                disc[m, s] = np.maximum(disc[m, s], rng.choice(opts))
-    deal = (rng.random((D, S)) < 0.025) & (disc == 0)              # lightning deals
-    disc[deal] = rng.choice([0.05, 0.10], size=deal.sum())
-    selling_price = np.round(list_price * (1 - disc))
+    list_price, unit_cost, disc, traffic, selling_price = simulate_prices(prod, days, events, rng)
 
     # ---- demand intensity --------------------------------------------------------------
     cat_season = {}
@@ -685,13 +694,12 @@ def simulate(cfg: dict, scale: float = 1.0) -> dict:
     def idx_date(i):
         return np.where(i >= 10 ** 5, "", (days[0] + pd.to_timedelta(np.minimum(i, 10 ** 5), "D")).strftime("%Y-%m-%d"))
 
-    final_lp = pd.Series(np.where(prod.price_change_idx < D,
-                                  indian_price(prod.base_list_price * prod.price_change_factor),
-                                  prod.base_list_price), index=prod.index)
+    # The catalog shows each product's current price and cost, i.e. the values on the last day.
+    final_lp = pd.Series(list_price[-1], index=prod.index)
     products = pd.DataFrame({
         "sku_id": prod.sku_id, "product_name": prod.product_name, "category": prod.category,
         "list_price": final_lp,
-        "unit_cost": np.where(prod.price_change_idx < D, np.round(prod.base_unit_cost * (1 + (prod.price_change_factor - 1) * 0.8), 2), prod.base_unit_cost),
+        "unit_cost": unit_cost[-1],
         "weight_kg": prod.weight_kg, "launch_date": idx_date(prod.launch_idx.values),
         "discontinued_date": idx_date(prod.discontinued_idx.values),
         "primary_vendor_id": vendors.vendor_id.values[prod.primary_vendor_idx.values],
