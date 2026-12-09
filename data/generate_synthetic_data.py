@@ -774,14 +774,14 @@ def compute_money(lines, orders, customers, vendors):
                          "late_penalty": late_penalty, "net_profit": net_profit, "line_status": line_status(lines)})
 
 
-def to_date(first_day, day_index, known):
-    """Day numbers -> 'YYYY-MM-DD' text, blank where the date is not known."""
+def to_date(first_day, day_index, known=True):
+    """Day numbers -> 'YYYY-MM-DD' text, blank where the date is not known (all known by default)."""
     dates = (first_day + pd.to_timedelta(day_index, "D")).strftime("%Y-%m-%d")
     return pd.Series(np.where(known, dates, ""))
 
 
 def to_date_or_blank(first_day, day_index):
-    """Like to_date, but NEVER becomes a blank (and is kept out of the date maths)."""
+    """Day numbers -> dates; the NEVER marker becomes a blank (and is kept out of the date maths)."""
     is_never = day_index >= NEVER
     dates = (first_day + pd.to_timedelta(np.where(is_never, 0, day_index), "D")).strftime("%Y-%m-%d")
     return np.where(is_never, "", dates)
@@ -806,7 +806,6 @@ def build_public_tables(cfg, days, catalog, vendors, customers, orders, lines, l
     is_returned = lines.is_returned.to_numpy()
     cancelled = lines.cancelled.to_numpy()
     shipped = (~cancelled) & (~lines.processing.to_numpy())
-    every_line = np.ones(n_lines, bool)
 
     order_codes = order_ids(cfg, len(orders))
     customer_codes = customer_ids(cfg, len(customers))
@@ -825,7 +824,7 @@ def build_public_tables(cfg, days, catalog, vendors, customers, orders, lines, l
         "product_cost": lines.product_cost.to_numpy(),
         "shipping_cost": lines.shipping_cost.to_numpy(),
         "payment_fee": lines.payment_fee.to_numpy(),
-        "order_date": to_date(first_day, lines.day.to_numpy(), every_line),
+        "order_date": to_date(first_day, lines.day.to_numpy()),
         "shipped_date": to_date(first_day, lines.ship_day.to_numpy(), shipped),
         "estimated_delivery_date": to_date(first_day, lines.promised_day.to_numpy(), ~cancelled),
         "actual_delivery_date": to_date(first_day, lines.deliver_day.to_numpy(), delivered),
@@ -855,7 +854,7 @@ def build_public_tables(cfg, days, catalog, vendors, customers, orders, lines, l
     order_customer = orders.customer.to_numpy()
     orders_table = pd.DataFrame({
         "order_id": order_codes, "customer_id": customer_codes[order_customer],
-        "order_date": (first_day + pd.to_timedelta(orders.day.to_numpy(), "D")).strftime("%Y-%m-%d"),
+        "order_date": to_date(first_day, orders.day.to_numpy()),
         "payment_method": orders.payment.to_numpy(),
         "shipping_mode": np.where(orders.express.to_numpy(), "express", "standard"),
         "order_status": order_status,
@@ -864,7 +863,7 @@ def build_public_tables(cfg, days, catalog, vendors, customers, orders, lines, l
     # Only customers who placed at least one order appear in the export.
     customers_table = pd.DataFrame({
         "customer_id": customer_codes,
-        "signup_date": (first_day + pd.to_timedelta(customers.signup_day.to_numpy(), "D")).strftime("%Y-%m-%d"),
+        "signup_date": to_date(first_day, customers.signup_day.to_numpy()),
         "region": [ZONES[z] for z in customers.zone], "state": customers.state.to_numpy(),
         "city_tier": customers.city_tier.to_numpy() + 1,
         "acquisition_channel": customers.channel.to_numpy(),
@@ -920,10 +919,10 @@ def build_truth_tables(cfg, days, events, catalog, vendors, customers, orders, l
         "customer_id": customer_ids(cfg, len(customers)),
         "segment": np.array(SEGMENTS)[customers.segment.to_numpy()],
         "activity_rate": customers.activity.to_numpy().round(4),
-        "churn_date": (first_day + pd.to_timedelta(customers.churn_day.to_numpy(), "D")).strftime("%Y-%m-%d"),
+        "churn_date": to_date(first_day, customers.churn_day.to_numpy()),
     }).iloc[np.unique(orders.customer.to_numpy())]
 
-    all_return_dates = to_date(first_day, lines.return_day.to_numpy(), np.ones(len(lines), bool))
+    all_return_dates = to_date(first_day, lines.return_day.to_numpy())
     censored_returns = items.loc[censored, ["order_line_id", "sku_id"]].copy()
     censored_returns["true_return_date"] = all_return_dates[censored].values
     censored_returns["true_return_reason"] = reason[censored]
