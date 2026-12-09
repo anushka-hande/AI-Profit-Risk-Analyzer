@@ -6,7 +6,8 @@ Checks integrity (keys, arithmetic, no future information), realism (rates insid
 ranges), and that the signals each model needs are actually present (festive uplift, price
 elasticity, late delivery driven by more than the vendor, vendor problems visible in returns).
 
-Usage:  python validate_synthetic_data.py --data data/synthetic_data
+Usage:  python data/validate_synthetic_data.py                # checks data/synthetic_data
+        python data/validate_synthetic_data.py --data ./tmp
 Exit code 1 if any check fails.
 """
 import argparse
@@ -15,6 +16,9 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
+
+# The dataset lives next to this script, so the default works from any folder.
+DEFAULT_DATA_DIR = Path(__file__).parent / "synthetic_data"
 
 RESULTS = []
 
@@ -209,7 +213,7 @@ def tenant_c_checks(folder: Path):
 def main():
     sys.stdout.reconfigure(encoding="utf-8")  # Windows defaults to cp1252, which has no ₹ sign
     parser = argparse.ArgumentParser()
-    parser.add_argument("--data", default="data/synthetic_data")
+    parser.add_argument("--data", default=DEFAULT_DATA_DIR)
     root = Path(parser.parse_args().data)
 
     skus = {}

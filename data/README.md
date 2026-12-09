@@ -31,8 +31,8 @@ Licence: CC BY-NC-SA 4.0 (non-commercial, attribution to Olist). That's why it i
 ## Regenerating the synthetic data
 
 ```bash
-python generate_synthetic_data.py --out ./data/synthetic_data
-python validate_synthetic_data.py --data ./data/synthetic_data   # expect 104/104
+python data/generate_synthetic_data.py   # writes data/synthetic_data
+python data/validate_synthetic_data.py   # expect 104/104
 ```
 
 The output is deterministic (fixed seeds), so regenerating gives identical files.
