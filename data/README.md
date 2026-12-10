@@ -24,7 +24,7 @@ data/olist/
 └── product_category_name_translation.csv
 ```
 
-The loaders currently read the customers, order_items, order_reviews, orders and products files. The rest are kept for planned features (for example, geolocation for delivery distance).
+The app loads Olist through its own connector rather than the upload screen, because its files need joining and its quantities are stored as repeated rows. Keep all nine files: the connector uses orders, items, customers, products, sellers and reviews, and geolocation is there for delivery distance.
 
 Licence: CC BY-NC-SA 4.0 (non-commercial, attribution to Olist). That's why it isn't redistributed in this repo.
 
