@@ -1,0 +1,54 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  analytics:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: analytics/requirements*.txt
+      - run: pip install -r analytics/requirements-dev.txt
+      # shortcut: pytest exits 5 when it finds no tests; allowed until the first tests land (ROADMAP 1.5), then remove the "|| ..." part.
+      - run: pytest || [ $? -eq 5 ]
+
+  backend:
+    runs-on: ubuntu-latest
+    # Spring's tests start the app, which runs every Flyway migration against a real database.
+    services:
+      db:
+        image: pgvector/pgvector:pg16
+        env:
+          POSTGRES_DB: profit_copilot
+          POSTGRES_USER: profit_copilot
+          # A throwaway database that lives only for this job, so no password is needed.
+          POSTGRES_HOST_AUTH_METHOD: trust
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U profit_copilot -d profit_copilot"
+          --health-interval 5s
+          --health-timeout 3s
+          --health-retries 10
+    env:
+      SPRING_DATASOURCE_URL: jdbc:postgresql://localhost:5432/profit_copilot
+      SPRING_DATASOURCE_USERNAME: profit_copilot
+      SPRING_DATASOURCE_PASSWORD: ""
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: "17"
+          cache: maven
+      # Files committed from Windows lose the executable bit, so call the wrapper through sh.
+      - run: sh mvnw --batch-mode test

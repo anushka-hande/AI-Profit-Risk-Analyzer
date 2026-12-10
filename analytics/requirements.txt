@@ -1,0 +1,13 @@
+# Runtime packages for the analytics service. Approved list: docs/ai/DEPENDENCIES.md.
+pandas==3.0.5
+numpy==2.4.6
+openpyxl==3.1.5
+SQLAlchemy==2.0.51
+psycopg[binary]==3.3.10
+fastapi==0.141.1
+uvicorn==0.52.1
+lightgbm==4.7.0
+scikit-learn==1.9.0
+langchain==1.5.3
+langchain-google-genai==4.6.0
+pgvector==0.5.1

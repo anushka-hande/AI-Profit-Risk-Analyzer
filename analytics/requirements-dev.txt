@@ -1,0 +1,5 @@
+# Test and lint tools, on top of the runtime packages.
+-r requirements.txt
+pytest==9.2.0
+httpx==0.29.0
+pyflakes==4.1.0

@@ -977,8 +977,8 @@ def simulate(cfg: dict, scale: float = 1.0) -> dict:
 
 def export_full(sim, out: Path):
     for name in ("products", "vendors", "customers", "orders", "order_items"):
-        sim[name].to_csv(out / f"{name}.csv", index=False)
-    sim["price_history"].to_csv(out / "product_price_history.csv", index=False)
+        sim[name].to_csv(out / f"{name}.csv", index=False, lineterminator="\n")
+    sim["price_history"].to_csv(out / "product_price_history.csv", index=False, lineterminator="\n")
 
 
 def export_sales_export(sim, out: Path, rng):
@@ -1028,7 +1028,7 @@ def export_sales_export(sim, out: Path, rng):
     export.loc[(roll >= 0.025) & (roll < 0.028), "ShipState"] = ""
     duplicates = export.sample(frac=0.01, random_state=int(rng.integers(1e9)))
     export = pd.concat([export, duplicates]).sort_index(kind="stable").reset_index(drop=True)
-    export.to_csv(out / "sales_export.csv", index=False, encoding="utf-8-sig")
+    export.to_csv(out / "sales_export.csv", index=False, lineterminator="\n", encoding="utf-8-sig")
 
 
 def export_orders_minimal(sim, out: Path):
@@ -1042,7 +1042,7 @@ def export_orders_minimal(sim, out: Path):
     returned = items[items.is_returned == 1]
     returns = pd.DataFrame({"date": returned.return_date, "item_id": returned.sku_id,
                             "units": -returned.returned_quantity, "price": returned.selling_price})
-    pd.concat([sales, returns]).sort_values("date", kind="stable").to_csv(out / "orders_minimal.csv", index=False)
+    pd.concat([sales, returns]).sort_values("date", kind="stable").to_csv(out / "orders_minimal.csv", index=False, lineterminator="\n")
 
 
 def write_calendar(out: Path):
@@ -1062,7 +1062,7 @@ def write_calendar(out: Path):
         rows.append(dict(event="Holi", start_date=date, end_date=date, categories="apparel,beauty",
                          type="festival", date_is_approximate=False))
     calendar = pd.DataFrame(rows).drop_duplicates().sort_values("start_date")
-    calendar.to_csv(out / "calendar_india_events.csv", index=False)
+    calendar.to_csv(out / "calendar_india_events.csv", index=False, lineterminator="\n")
 
 
 def summarize(sim) -> dict:
@@ -1108,10 +1108,10 @@ def main():
             export_orders_minimal(sim, tenant_dir)
         # _truth: the generator's hidden parameters, plus the clean full-schema version of this tenant
         for name, table in sim["truth"].items():
-            table.to_csv(tenant_dir / "_truth" / f"{name}.csv", index=False)
+            table.to_csv(tenant_dir / "_truth" / f"{name}.csv", index=False, lineterminator="\n")
         if cfg["export"] != "full":
             for name in ("products", "vendors", "customers", "orders", "order_items"):
-                sim[name].to_csv(tenant_dir / "_truth" / f"clean_{name}.csv", index=False)
+                sim[name].to_csv(tenant_dir / "_truth" / f"clean_{name}.csv", index=False, lineterminator="\n")
         summary[cfg["folder"]] = summarize(sim)
         print(f"[{tenant}] {cfg['folder']}: {json.dumps(summary[cfg['folder']])}")
     (out / "generation_summary.json").write_text(json.dumps(summary, indent=2))
