@@ -126,7 +126,7 @@ Return windows are 7 days for electronics and beauty, 10 for the rest. Returns d
 | Capability | Fields needed | A | B | C |
 |---|---|:-:|:-:|:-:|
 | Demand forecast | sku, date, quantity, ≥ 8 weeks | ✓ | ✓ | ✓ |
-| Revenue after returns | price (+ returns) | ✓ | ✓ (no returns) | ✓ (aggregate returns) |
+| Revenue after returns | price (+ returns) | ✓ | gross only (returns not recorded) | ✓ (aggregate returns) |
 | True margin / net profit | + unit cost, shipping | ✓ | ✗ | ✗ |
 | Late-delivery risk (per order) | promised + actual delivery date | ✓ | ✓ | ✗ |
 | Vendor risk (per vendor) | + vendor id (+ return reasons) | ✓ | ✗ | ✗ |
@@ -153,9 +153,11 @@ All 104 checks pass (`validation_report.txt`). Headline numbers:
 
 | | A | B | C |
 |---|---|---|---|
-| Late delivery rate | 11.0% | 10.4% | 12.6% |
+| Late delivery rate | 11.0% | 10.4% | 12.6%* |
 | Return rate (delivered) | 11.6% | 14.1% | 7.3% |
 | Net margin | 18% | 36% | 17% |
+
+\* All three columns are measured on the generator's full truth. C's file has no delivery dates, so the app can't see its late rate; B's file has no returns or costs, so its return rate and margin are invisible to the app too.
 
 Return rate by category for A: apparel ~17%, sports ~9%, electronics ~8%, home ~8%, beauty ~3%.
 Pre-Diwali uplift is about 2×. Year-over-year growth is +18–30%.
@@ -171,10 +173,10 @@ Pre-Diwali uplift is about 2×. Year-over-year growth is +18–30%.
 
 Late-delivery risk therefore carries signal beyond the vendor, which is why it should be a separate model from vendor risk. Return risk is learnable but not trivial; adding SKU-level and customer-level return history should lift it further.
 
-## 8. Changes needed elsewhere in the project
+## 8. How the app uses this dataset
 
-1. **Mapping configs:** `synthetic_a_mapping.json` must be updated for the new A columns (`refund_amount`, `recovered_cost`, `returned_quantity`, `line_status`, `payment_fee`; `return_cost` no longer exists). B and C need new mappings; they are the first test of the rules + AI + confirm mapping flow.
-2. **Canonical schema:** add order `payment_method`, `shipping_mode`, `order_status` and line `line_status`, `returned_quantity`, `refund_amount`, `recovered_cost`, `payment_fee`. Add customer `region`, `city_tier`. These also feed the support assistant's order lookup.
-3. **Profit engine:** subtract product cost (currently missing from the formula) and treat returns as refunds. Use only delivered and returned lines.
-4. **Training:** exclude `in_transit` / `processing` lines from labels, and train return risk only on lines delivered more than one return window before the snapshot.
-5. **Risk split:** add `late_delivery_predictions` (line-level classifier) and expand `vendor_risk_scores` into components: late rate, average delay, damaged/defective/wrong-item rate, cost, recent trend.
+- **A, B and C go through the normal upload path**, the same as a real store's file: the auto-mapper proposes a mapping, a person confirms it, and the loader writes the canonical tables. No hand-written mapping file exists for any tenant.
+- **`_truth/` is the answer key.** The mapper's output for B and C is compared with `clean_*.csv`, and the models are checked against the truth files. Only evaluation code reads `_truth/`.
+- **Profit** subtracts product cost, refunds, shipping, reverse shipping, payment fees and late penalties, and adds back recovered cost. Only delivered and returned lines count.
+- **Training** excludes `in_transit` and `processing` lines from labels, and trains return risk only on lines delivered more than one return window before the last date in the data.
+- **Late-delivery risk** (per line, a model) and **vendor risk** (per vendor, a scorecard of late rate, delay, damaged/defective/wrong-item rate and trend) are kept separate.
