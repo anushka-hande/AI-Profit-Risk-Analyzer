@@ -16,6 +16,7 @@ import argparse
 import re
 import subprocess
 import sys
+import threading
 import time
 import uuid
 from pathlib import Path
@@ -78,6 +79,9 @@ def watch_output(name, ready, timeout):
     started = time.monotonic()
     logs = subprocess.Popen(["docker", "logs", "-f", name], stdout=subprocess.PIPE,
                             stderr=subprocess.STDOUT, text=True, encoding="utf-8", errors="replace")
+    # The loop only checks the time when a line arrives, so a silent hang needs a timer.
+    timer = threading.Timer(timeout, logs.kill)
+    timer.start()
     try:
         for line in logs.stdout:
             elapsed = time.monotonic() - started
@@ -90,6 +94,7 @@ def watch_output(name, ready, timeout):
                 break
         return time.monotonic() - started, "timeout or the container stopped"
     finally:
+        timer.cancel()
         logs.kill()
 
 

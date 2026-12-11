@@ -17,6 +17,8 @@ jobs:
       - run: pip install -r analytics/requirements-dev.txt
       # shortcut: pytest exits 5 when it finds no tests; allowed until the first tests land (ROADMAP 1.5), then remove the "|| ..." part.
       - run: pytest || [ $? -eq 5 ]
+      # The committed dataset must still pass the validator.
+      - run: python data/validate_synthetic_data.py
 
   backend:
     runs-on: ubuntu-latest
