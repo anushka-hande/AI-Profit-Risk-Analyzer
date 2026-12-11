@@ -1,4 +1,4 @@
-package com.profitcopilot.backend;
+package com.profitlens.backend;
 
 import java.util.TimeZone;
 

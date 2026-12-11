@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Synthetic e-commerce data generator for the AI Profit & Risk Analyzer (Profit Copilot).
+Synthetic e-commerce data generator for the AI Profit & Risk Analyzer (ProfitLens).
 
 Generates three INDEPENDENT Indian (INR) online stores, each simulated from its own
 random seed, catalog, vendors, customers and date range, then exported in a different

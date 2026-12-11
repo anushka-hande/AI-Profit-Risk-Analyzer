@@ -27,20 +27,20 @@ jobs:
       db:
         image: pgvector/pgvector:pg16
         env:
-          POSTGRES_DB: profit_copilot
-          POSTGRES_USER: profit_copilot
+          POSTGRES_DB: profitlens
+          POSTGRES_USER: profitlens
           # A throwaway database that lives only for this job, so no password is needed.
           POSTGRES_HOST_AUTH_METHOD: trust
         ports:
           - 5432:5432
         options: >-
-          --health-cmd "pg_isready -U profit_copilot -d profit_copilot"
+          --health-cmd "pg_isready -U profitlens -d profitlens"
           --health-interval 5s
           --health-timeout 3s
           --health-retries 10
     env:
-      SPRING_DATASOURCE_URL: jdbc:postgresql://localhost:5432/profit_copilot
-      SPRING_DATASOURCE_USERNAME: profit_copilot
+      SPRING_DATASOURCE_URL: jdbc:postgresql://localhost:5432/profitlens
+      SPRING_DATASOURCE_USERNAME: profitlens
       SPRING_DATASOURCE_PASSWORD: ""
     defaults:
       run:

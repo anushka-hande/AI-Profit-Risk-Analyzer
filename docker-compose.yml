@@ -4,8 +4,8 @@ services:
     # Postgres 16 to match Neon, with the pgvector extension available.
     image: pgvector/pgvector:pg16
     environment:
-      POSTGRES_DB: profit_copilot
-      POSTGRES_USER: profit_copilot
+      POSTGRES_DB: profitlens
+      POSTGRES_USER: profitlens
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
     ports:
       # Only reachable from this machine.
@@ -13,7 +13,7 @@ services:
     volumes:
       - pgdata:/var/lib/postgresql/data
     healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U profit_copilot -d profit_copilot"]
+      test: ["CMD-SHELL", "pg_isready -U profitlens -d profitlens"]
       interval: 5s
       timeout: 3s
       retries: 10

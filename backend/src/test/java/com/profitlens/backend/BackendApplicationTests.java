@@ -1,4 +1,4 @@
-package com.profitcopilot.backend;
+package com.profitlens.backend;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

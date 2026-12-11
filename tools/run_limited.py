@@ -9,7 +9,7 @@ pattern from the line it prints once it's up, and it's measured until that line.
 Run from the project folder (it's mounted at /work inside the container):
     python tools/run_limited.py python:3.11-slim -- python -c "print(sum(range(10**7)))"
     python tools/run_limited.py eclipse-temurin:17-jre --ready "Started \\w+ in" \
-        -e SPRING_DATASOURCE_URL=jdbc:postgresql://db:5432/profit_copilot \
+        -e SPRING_DATASOURCE_URL=jdbc:postgresql://db:5432/profitlens \
         -- java -jar backend/target/backend-0.0.1-SNAPSHOT.jar
 """
 import argparse
