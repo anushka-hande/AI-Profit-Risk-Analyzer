@@ -1,0 +1,42 @@
+{
+  "file": "tenant_B_partial/sales_export.csv",
+  "columns": {
+    "order_id": [
+      "order_items.order_id",
+      "orders.order_id"
+    ],
+    "OrderDate": [
+      "orders.order_date"
+    ],
+    "ProductCode": [
+      "order_items.sku_id",
+      "products.sku_id"
+    ],
+    "ProductName": [
+      "products.product_name"
+    ],
+    "Qty": [
+      "order_items.quantity"
+    ],
+    "UnitPrice": [
+      "order_items.list_price"
+    ],
+    "Disc_Percent": [
+      "order_items.discount_rate"
+    ],
+    "ShipState": [
+      "orders.ship_state"
+    ],
+    "ETA": [
+      "order_items.estimated_delivery_date"
+    ],
+    "DeliveredOn": [
+      "order_items.actual_delivery_date"
+    ],
+    "Status": [
+      "order_items.line_status"
+    ]
+  },
+  "ignored": {},
+  "note": "UnitPrice is the price before discount (MAPPING.md \u00a78); the mapper asks the store to confirm. One flat file feeds orders, order_items and stub products."
+}

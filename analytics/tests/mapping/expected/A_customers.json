@@ -1,0 +1,24 @@
+{
+  "file": "tenant_A_full/customers.csv",
+  "columns": {
+    "customer_id": [
+      "customers.customer_id"
+    ],
+    "signup_date": [
+      "customers.signup_date"
+    ],
+    "region": [
+      "customers.region"
+    ],
+    "state": [
+      "customers.state"
+    ],
+    "city_tier": [
+      "customers.city_tier"
+    ],
+    "acquisition_channel": [
+      "customers.acquisition_channel"
+    ]
+  },
+  "ignored": {}
+}

@@ -1,0 +1,33 @@
+{
+  "file": "tenant_A_full/products.csv",
+  "columns": {
+    "sku_id": [
+      "products.sku_id"
+    ],
+    "product_name": [
+      "products.product_name"
+    ],
+    "category": [
+      "products.category"
+    ],
+    "list_price": [
+      "products.list_price"
+    ],
+    "unit_cost": [
+      "products.unit_cost"
+    ],
+    "weight_kg": [
+      "products.weight_kg"
+    ],
+    "launch_date": [
+      "products.launch_date"
+    ],
+    "discontinued_date": [
+      "products.discontinued_date"
+    ],
+    "primary_vendor_id": [
+      "products.primary_vendor_id"
+    ]
+  },
+  "ignored": {}
+}

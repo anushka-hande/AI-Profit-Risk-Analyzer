@@ -1,0 +1,86 @@
+{
+  "file": "tenant_A_full/order_items.csv",
+  "columns": {
+    "order_id": [
+      "order_items.order_id",
+      "orders.order_id"
+    ],
+    "order_line_id": [
+      "order_items.order_line_id"
+    ],
+    "sku_id": [
+      "order_items.sku_id"
+    ],
+    "vendor_id": [
+      "order_items.vendor_id"
+    ],
+    "quantity": [
+      "order_items.quantity"
+    ],
+    "list_price": [
+      "order_items.list_price"
+    ],
+    "discount_rate": [
+      "order_items.discount_rate"
+    ],
+    "selling_price": [
+      "order_items.selling_price"
+    ],
+    "unit_cost": [
+      "order_items.unit_cost"
+    ],
+    "shipping_cost": [
+      "order_items.shipping_cost"
+    ],
+    "payment_fee": [
+      "order_items.payment_fee"
+    ],
+    "shipped_date": [
+      "order_items.shipped_date"
+    ],
+    "estimated_delivery_date": [
+      "order_items.estimated_delivery_date"
+    ],
+    "actual_delivery_date": [
+      "order_items.actual_delivery_date"
+    ],
+    "is_returned": [
+      "order_items.is_returned"
+    ],
+    "returned_quantity": [
+      "order_items.returned_quantity"
+    ],
+    "return_date": [
+      "order_items.return_date"
+    ],
+    "return_reason": [
+      "order_items.return_reason"
+    ],
+    "refund_amount": [
+      "order_items.refund_amount"
+    ],
+    "reverse_shipping_cost": [
+      "order_items.reverse_shipping_cost"
+    ],
+    "recovered_cost": [
+      "order_items.recovered_cost"
+    ],
+    "late_penalty": [
+      "order_items.late_penalty"
+    ],
+    "line_status": [
+      "order_items.line_status"
+    ],
+    "order_date": [
+      "orders.order_date"
+    ]
+  },
+  "ignored": {
+    "gross_revenue": "computed by us, never taken from a file (MAPPING.md \u00a73)",
+    "product_cost": "computed by us, never taken from a file (MAPPING.md \u00a73); the file's value is only used as a check",
+    "is_late_delivery": "computed by us, never taken from a file (MAPPING.md \u00a73)",
+    "delivery_delay_days": "computed by us, never taken from a file (MAPPING.md \u00a73)",
+    "net_profit": "the profit job's one formula computes it, so a store's own formula can't leak in (ML-3)"
+  },
+  "note": "order_date also sits in orders.csv; here it feeds orders.order_date too, so the order_id column feeds orders.order_id as the key."
+}

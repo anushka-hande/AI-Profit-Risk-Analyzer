@@ -1,0 +1,24 @@
+{
+  "file": "tenant_A_full/orders.csv",
+  "columns": {
+    "order_id": [
+      "orders.order_id"
+    ],
+    "customer_id": [
+      "orders.customer_id"
+    ],
+    "order_date": [
+      "orders.order_date"
+    ],
+    "payment_method": [
+      "orders.payment_method"
+    ],
+    "shipping_mode": [
+      "orders.shipping_mode"
+    ],
+    "order_status": [
+      "orders.order_status"
+    ]
+  },
+  "ignored": {}
+}

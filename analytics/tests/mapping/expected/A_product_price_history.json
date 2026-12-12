@@ -1,0 +1,18 @@
+{
+  "file": "tenant_A_full/product_price_history.csv",
+  "columns": {
+    "sku_id": [
+      "product_price_history.sku_id"
+    ],
+    "effective_from": [
+      "product_price_history.effective_from"
+    ],
+    "list_price": [
+      "product_price_history.list_price"
+    ],
+    "unit_cost": [
+      "product_price_history.unit_cost"
+    ]
+  },
+  "ignored": {}
+}

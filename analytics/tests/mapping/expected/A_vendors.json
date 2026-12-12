@@ -1,0 +1,23 @@
+{
+  "file": "tenant_A_full/vendors.csv",
+  "columns": {
+    "vendor_id": [
+      "vendors.vendor_id"
+    ],
+    "vendor_name": [
+      "vendors.vendor_name"
+    ],
+    "warehouse_zone": [
+      "vendors.warehouse_zone"
+    ],
+    "warehouse_city": [
+      "vendors.warehouse_city"
+    ],
+    "onboarded_date": [
+      "vendors.onboarded_date"
+    ]
+  },
+  "ignored": {
+    "shipping_cost_per_kg": "not stored: the shipping cost per line is what counts (MAPPING.md \u00a73)"
+  }
+}

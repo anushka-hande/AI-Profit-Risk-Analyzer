@@ -1,0 +1,20 @@
+{
+  "file": "tenant_C_minimal/orders_minimal.csv",
+  "columns": {
+    "date": [
+      "orders.order_date"
+    ],
+    "item_id": [
+      "order_items.sku_id",
+      "products.sku_id"
+    ],
+    "units": [
+      "order_items.quantity"
+    ],
+    "price": [
+      "order_items.selling_price"
+    ]
+  },
+  "ignored": {},
+  "note": "A POS file: negative units become return events (returns_from_negative_units), price is the selling price, and each row is its own order (order_id_per_row)."
+}

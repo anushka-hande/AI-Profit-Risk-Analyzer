@@ -1,0 +1,389 @@
+{
+  "note": "Frozen on 2026-12-12, before fields.py exists (D-35). Never edit after the first synonym is written. Each original header has four renames: 1-2 are the development half (thresholds are tuned on them), 3-4 the test half (scored once, reported as G1).",
+  "renames": {
+    "customer_id": [
+      "Cust No",
+      "Buyer ID",
+      "Customer Code",
+      "Client Ref"
+    ],
+    "signup_date": [
+      "Joined On",
+      "Registration Date",
+      "Account Created",
+      "First Seen"
+    ],
+    "region": [
+      "Zone",
+      "Sales Region",
+      "Area",
+      "Geo Zone"
+    ],
+    "state": [
+      "State Name",
+      "Province",
+      "Customer State",
+      "Billing State"
+    ],
+    "city_tier": [
+      "Tier",
+      "City Class",
+      "Town Tier",
+      "Metro Tier"
+    ],
+    "acquisition_channel": [
+      "Source",
+      "Signup Channel",
+      "Marketing Source",
+      "Lead Source"
+    ],
+    "order_id": [
+      "Order No",
+      "Order Number",
+      "Invoice No",
+      "Order Ref"
+    ],
+    "payment_method": [
+      "Payment Mode",
+      "Paid Via",
+      "Pay Type",
+      "Tender"
+    ],
+    "shipping_mode": [
+      "Delivery Type",
+      "Ship Speed",
+      "Service Level",
+      "Courier Mode"
+    ],
+    "order_status": [
+      "Status of Order",
+      "Order State",
+      "Fulfillment",
+      "Overall Status"
+    ],
+    "product_name": [
+      "Item Name",
+      "Title",
+      "Product Title",
+      "Description"
+    ],
+    "category": [
+      "Department",
+      "Product Type",
+      "Category Name",
+      "Collection"
+    ],
+    "weight_kg": [
+      "Weight",
+      "Wt (kg)",
+      "Shipping Weight",
+      "Net Wt"
+    ],
+    "launch_date": [
+      "Listed On",
+      "Live Date",
+      "Available From",
+      "Launched"
+    ],
+    "discontinued_date": [
+      "Delisted On",
+      "End of Life",
+      "Discontinued",
+      "Inactive From"
+    ],
+    "primary_vendor_id": [
+      "Main Supplier",
+      "Default Vendor",
+      "Supplier",
+      "Sourced From"
+    ],
+    "vendor_name": [
+      "Supplier Name",
+      "Seller Name",
+      "Vendor",
+      "Company"
+    ],
+    "warehouse_zone": [
+      "WH Region",
+      "Dispatch Zone",
+      "Hub Zone",
+      "Origin Zone"
+    ],
+    "warehouse_city": [
+      "WH City",
+      "Dispatch City",
+      "Hub",
+      "Origin City"
+    ],
+    "shipping_cost_per_kg": [
+      "Rate per Kg",
+      "Freight/kg",
+      "Per Kg Rate",
+      "Courier Rate per Kg"
+    ],
+    "onboarded_date": [
+      "Supplier Since",
+      "Joined",
+      "Partner Since",
+      "Contract Start"
+    ],
+    "effective_from": [
+      "Valid From",
+      "Start Date",
+      "Price Date",
+      "Effective Date"
+    ],
+    "order_line_id": [
+      "Line ID",
+      "Item Line No",
+      "Suborder ID",
+      "Line Ref"
+    ],
+    "sku_id": [
+      "SKU",
+      "Item Code",
+      "Product SKU",
+      "Seller SKU"
+    ],
+    "vendor_id": [
+      "Supplier ID",
+      "Seller Code",
+      "Vendor Code",
+      "Supplier Ref"
+    ],
+    "quantity": [
+      "Pieces",
+      "Qty Ordered",
+      "No of Units",
+      "Order Qty"
+    ],
+    "list_price": [
+      "MRP",
+      "Price Before Discount",
+      "Catalogue Price",
+      "Tag Price"
+    ],
+    "discount_rate": [
+      "Discount %",
+      "Disc Rate",
+      "Markdown",
+      "Discount Pct"
+    ],
+    "selling_price": [
+      "Sale Price",
+      "Price Paid",
+      "Net Unit Price",
+      "Final Price"
+    ],
+    "gross_revenue": [
+      "Line Total",
+      "Gross Sales",
+      "Item Revenue",
+      "Sales Value"
+    ],
+    "unit_cost": [
+      "Cost Price",
+      "Purchase Price",
+      "COGS per Unit",
+      "Landed Cost"
+    ],
+    "product_cost": [
+      "Total COGS",
+      "Line Cost",
+      "Cost of Goods",
+      "Item Cost Total"
+    ],
+    "shipping_cost": [
+      "Freight",
+      "Delivery Charge",
+      "Courier Cost",
+      "Shipping Fee"
+    ],
+    "payment_fee": [
+      "Gateway Fee",
+      "Txn Charges",
+      "Payment Charges",
+      "PG Charges"
+    ],
+    "order_date": [
+      "Txn Dt",
+      "Date Ordered",
+      "Purchase Date",
+      "Order Placed On"
+    ],
+    "shipped_date": [
+      "Dispatch Date",
+      "Shipped On",
+      "Handover Date",
+      "Dispatched On"
+    ],
+    "estimated_delivery_date": [
+      "Promised Date",
+      "EDD",
+      "Expected Delivery",
+      "Delivery Due"
+    ],
+    "actual_delivery_date": [
+      "Delivered Date",
+      "Delivery Date",
+      "Received On",
+      "POD Date"
+    ],
+    "is_late_delivery": [
+      "Late?",
+      "Delayed Flag",
+      "SLA Breached",
+      "Late Flag"
+    ],
+    "delivery_delay_days": [
+      "Days Late",
+      "Delay (days)",
+      "SLA Delay",
+      "Late By Days"
+    ],
+    "is_returned": [
+      "Returned?",
+      "Return Flag",
+      "Return Y/N",
+      "Is Return"
+    ],
+    "returned_quantity": [
+      "Qty Returned",
+      "Return Units",
+      "Units Back",
+      "Returned Pcs"
+    ],
+    "return_date": [
+      "Returned On",
+      "Return Received",
+      "RMA Date",
+      "Reverse Pickup Date"
+    ],
+    "return_reason": [
+      "Reason for Return",
+      "RMA Reason",
+      "Return Cause",
+      "Why Returned"
+    ],
+    "refund_amount": [
+      "Refund",
+      "Amount Refunded",
+      "Refund Value",
+      "Credit Note Amount"
+    ],
+    "reverse_shipping_cost": [
+      "Return Shipping",
+      "Reverse Logistics Cost",
+      "Return Freight",
+      "Reverse Pickup Charge"
+    ],
+    "recovered_cost": [
+      "Restocked Value",
+      "Cost Recovered",
+      "Salvage Value",
+      "Resale Recovery"
+    ],
+    "late_penalty": [
+      "SLA Penalty",
+      "Late Fee",
+      "Delay Compensation",
+      "Late Credit"
+    ],
+    "net_profit": [
+      "Profit",
+      "Net Margin",
+      "Line Profit",
+      "Contribution"
+    ],
+    "line_status": [
+      "Item Status",
+      "Fulfilment Status",
+      "Line State",
+      "Shipment Status"
+    ],
+    "OrderDate": [
+      "Order Dt",
+      "Date of Order",
+      "Bill Date",
+      "Created At"
+    ],
+    "ProductCode": [
+      "Article No",
+      "Style Code",
+      "Item SKU",
+      "Product ID"
+    ],
+    "ProductName": [
+      "Item Description",
+      "Product",
+      "Style Name",
+      "Article Name"
+    ],
+    "Qty": [
+      "No of Pcs",
+      "Quantity Sold",
+      "Pcs",
+      "Count"
+    ],
+    "UnitPrice": [
+      "Rate",
+      "Unit MRP",
+      "Listed Price",
+      "Item Rate"
+    ],
+    "Disc_Percent": [
+      "Discount",
+      "Disc",
+      "Off %",
+      "Promo Discount"
+    ],
+    "ShipState": [
+      "Delivery State",
+      "Ship To State",
+      "Destination State",
+      "Consignee State"
+    ],
+    "ETA": [
+      "Expected By",
+      "Delivery ETA",
+      "Promise Date",
+      "Est Delivery"
+    ],
+    "DeliveredOn": [
+      "Delivered",
+      "Delivery Completed",
+      "Handed Over On",
+      "Actual Delivery"
+    ],
+    "Status": [
+      "Delivery Status",
+      "Current Status",
+      "Shipment State",
+      "Tracking Status"
+    ],
+    "date": [
+      "Sale Date",
+      "Bill Dt",
+      "Day",
+      "Transaction Date"
+    ],
+    "item_id": [
+      "Barcode",
+      "Item No",
+      "PLU",
+      "Article"
+    ],
+    "units": [
+      "Sold Qty",
+      "Nos",
+      "Units Sold",
+      "Pieces Sold"
+    ],
+    "price": [
+      "Billed Rate",
+      "Rate",
+      "Unit Rate",
+      "Price Each"
+    ]
+  }
+}
